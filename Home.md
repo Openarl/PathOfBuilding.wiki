@@ -5,6 +5,8 @@
 3. [[How can I get the most out of Path of Building?|https://github.com/Openarl/PathOfBuilding/wiki#How-can-I-get-the-most-out-of-Path-of-Building?]]
 4. [[Further reading|https://github.com/Openarl/PathOfBuilding/wiki#further-reading]]
 
+For a detailed list of features please see the main page: [https://github.com/Openarl/PathOfBuilding#features](https://github.com/Openarl/PathOfBuilding#features)
+
 ## What is Path of Building?
 In short, Path of Building (PoB) is a tool used to plan your Path of Exile character builds in an easy and efficient way with ability to share not only your build's tree but also items and skill gem setups which better help people to share accurate information and plan builds together! A quick glance at the features:
 * Skill tree planner
@@ -18,7 +20,7 @@ Path of Building solves the problem of varying stats and gear setups that people
 Within a build you're able to share versions of the tree that will display alternate versions of the tree such as HC and SC alternates or leveling variants of the build, no need to create and manage tons of versions of your build and easily shared to many makes this solve the issue or saving many links to skill tree setups per build.
 
 ## How can I get the most out of Path of Building?
-Read over the 'Getting Started' guide on the right side of this wiki page to get a better understanding of how to use PoB which will cover some of the features many users don't know exist.
+Read over the '[Getting Started](https://github.com/Openarl/PathOfBuilding/wiki/Getting-Started)' guide on the right side of this wiki page to get a better understanding of how to use PoB which will cover some of the features many users don't know exist.
 
 To get the most out of the tool you should report bugs as you experience them so that the developer can try to replicate and fix the issue(s).
 
