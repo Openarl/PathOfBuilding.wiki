@@ -1,8 +1,8 @@
 **Welcome to the PathOfBuilding wiki! - This wiki is a work in progress...**
 
-1. [[What is Path of Building?|https://github.com/Openarl/PathOfBuilding/wiki/home#what-is-path-of-building]]
-2. [[What problems does Path of Building solve?|https://github.com/Openarl/PathOfBuilding/wiki/home#What-problems-does-Path-of-Building-solve?]]
-3. [[How can I get the most out of Path of Building?|https://github.com/Openarl/PathOfBuilding/wiki/home#How-can-I-get-the-most-out-of-Path-of-Building?]]
+1. [[What is Path of Building?|https://github.com/Openarl/PathOfBuilding/wiki#what-is-path-of-building]]
+2. [[What problems does Path of Building solve?|https://github.com/Openarl/PathOfBuilding/wiki#What-problems-does-Path-of-Building-solve?]]
+3. [[How can I get the most out of Path of Building?|https://github.com/Openarl/PathOfBuilding/wiki#How-can-I-get-the-most-out-of-Path-of-Building?]]
 4. [[Further reading|https://github.com/Openarl/PathOfBuilding/wiki#further-reading]]
 
 ## What is Path of Building?
