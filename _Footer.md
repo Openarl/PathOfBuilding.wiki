@@ -1,0 +1,1 @@
+If you don't have Path of Building head to the releases page! [https://github.com/Openarl/PathOfBuilding/releases](https://github.com/Openarl/PathOfBuilding/releases)
